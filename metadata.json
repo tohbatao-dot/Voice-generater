@@ -1,0 +1,7 @@
+{
+  "name": "VoxCraft - Studio AI Text to Speech",
+  "description": "High-fidelity text-to-speech studio powered by Gemini 3.8 Flash TTS with voice design, vocal bursts, style direction, and audio export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
